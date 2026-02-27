@@ -1,0 +1,56 @@
+<mvc:View
+    controllerName="sales.dashboard.project4.controller.main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:viz="sap.viz.ui5.controls">
+
+    <Page id="_IDGenPage">
+
+        <content>
+            <VBox id="_IDGenVBox1">
+
+            
+                    <viz:VizFrame
+                        id="idColumn"
+                        vizType="column"
+                        width="100%"
+                        height="300px" />
+                
+
+                
+                    <viz:VizFrame
+                        id="idBar"
+                        vizType="bar"
+                        width="100%"
+                        height="300px" />
+                
+
+                
+                    <viz:VizFrame
+                        id="idLine"
+                        vizType="line"
+                        width="100%"
+                        height="300px" />
+                
+
+                
+                    <viz:VizFrame
+                        id="idPie"
+                        vizType="pie"
+                        width="100%"
+                        height="300px" />
+                
+
+                
+                    <viz:VizFrame
+                        id="idDonut"
+                        vizType="donut"
+                        width="100%"
+                        height="300px" />
+            
+
+            </VBox>
+        </content>
+
+    </Page>
+</mvc:View>
